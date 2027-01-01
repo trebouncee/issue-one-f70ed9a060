@@ -1,4 +1,4 @@
-import { buildMuseState } from './muse-seed.js?v=32';
+import { buildMuseState } from './muse-seed.js?v=33';
 // Data model, seed snapshot and pure selectors for Issue One.
 // Everything the UI shows is derived from this state; nothing is invented at render time.
 
