@@ -2,7 +2,7 @@ import {
   computeStats, computePullSummary, nextMainRun, sideLaneRuns, upNextRuns, nextPlannedSequenceItem,
   getNextIssue, issueLabel, runProgress, formatDate, formatRelativeDay, daysUntil, itemPickup,
   getRun, archivedRuns, LANES, physicalRuns, shelfStatusOfRun, combinedGroupProgress
-} from './data.js?v=35';
+} from './data.js?v=36';
 
 function norm(text) {
   return String(text || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9#]+/g, ' ').trim();

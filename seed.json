@@ -219,12 +219,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "indie-black-science",
@@ -562,13 +562,13 @@
       "queueOrder": 0,
       "fieldUpdatedAt": {
         "lane": 0,
-        "rating": 1798821417326,
-        "note": 1798821417326,
-        "review": 1798821417326,
+        "rating": 1798827452950,
+        "note": 1798827452950,
+        "review": 1798827452950,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "indie-deadly-class",
@@ -1627,12 +1627,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-deadly-class-v1-2",
@@ -1956,12 +1956,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "indie-fear-agent",
@@ -2570,12 +2570,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-hickman-f4",
@@ -2749,12 +2749,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-secret-warriors",
@@ -3213,12 +3213,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-immortal-hulk",
@@ -3407,12 +3407,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-second-coming",
@@ -3661,7 +3661,7 @@
         }
       ],
       "rating": null,
-      "note": "Next main: complete the 15-chapter crossover checklist.",
+      "note": "Finished Dec 31, 2026 — next is Uncanny X-Men #526 (Phase 1 Five Lights).",
       "reviewNote": "",
       "archived": false,
       "neverResurrect": false,
@@ -3676,12 +3676,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "dc-absolute-wonder-woman",
@@ -4110,12 +4110,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "run_my7hnzx7_sffpb17",
@@ -4859,12 +4859,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-black-panther-2009",
@@ -4992,13 +4992,13 @@
       "queueOrder": 1,
       "fieldUpdatedAt": {
         "lane": 0,
-        "rating": 1798821417326,
-        "note": 1798821417326,
+        "rating": 1798827452950,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-fear-agent-compendium",
@@ -5532,12 +5532,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-fraction-f4-ff",
@@ -5756,12 +5756,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "indie-low",
@@ -6070,12 +6070,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "indie-3w3m",
@@ -6519,12 +6519,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-batman-year-one",
@@ -6638,12 +6638,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-doomwar",
@@ -6771,13 +6771,13 @@
       "queueOrder": 2,
       "fieldUpdatedAt": {
         "lane": 0,
-        "rating": 1798821417326,
-        "note": 1798821417326,
+        "rating": 1798827452950,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "dc-morrison-batman",
@@ -7866,12 +7866,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-bitter-root-v1",
@@ -8000,12 +8000,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "run_my7hmjvd_89zzkkc",
@@ -8704,12 +8704,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-01",
@@ -8763,12 +8763,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-xmen-leadup",
@@ -8784,17 +8784,17 @@
       "cover": "assets/covers/xmen-leadup.jpg",
       "altCover": null,
       "coverKey": "xmen-leadup.jpg",
-      "totalIssues": 27,
-      "legacyTotal": 27,
+      "totalIssues": 96,
+      "legacyTotal": 96,
       "legacyRead": 0,
-      "nextIssueLabel": "X-Men Lead-Up → AvX #526",
+      "nextIssueLabel": "Uncanny X-Men #526 — Transonic",
       "progressMode": "issues",
       "issues": [
         {
           "id": "marvel-xmen-leadup-t0",
-          "number": "526–529",
+          "number": "",
           "label": null,
-          "title": "Uncanny X-Men #526–529",
+          "title": "Phase 1 — Five Lights · Uncanny X-Men #526–529",
           "parentId": "",
           "isGroup": true,
           "done": false,
@@ -8809,7 +8809,7 @@
           "id": "marvel-xmen-leadup-t0-c0",
           "number": "526",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #526",
+          "title": "Uncanny X-Men #526 — Transonic",
           "parentId": "marvel-xmen-leadup-t0",
           "isGroup": false,
           "done": false,
@@ -8824,7 +8824,7 @@
           "id": "marvel-xmen-leadup-t0-c1",
           "number": "527",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #527",
+          "title": "#527 — Velocidad",
           "parentId": "marvel-xmen-leadup-t0",
           "isGroup": false,
           "done": false,
@@ -8839,7 +8839,7 @@
           "id": "marvel-xmen-leadup-t0-c2",
           "number": "528",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #528",
+          "title": "#528 — Oya",
           "parentId": "marvel-xmen-leadup-t0",
           "isGroup": false,
           "done": false,
@@ -8854,7 +8854,7 @@
           "id": "marvel-xmen-leadup-t0-c3",
           "number": "529",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #529",
+          "title": "#529 — Primal",
           "parentId": "marvel-xmen-leadup-t0",
           "isGroup": false,
           "done": false,
@@ -8867,9 +8867,9 @@
         },
         {
           "id": "marvel-xmen-leadup-t1",
-          "number": "1–5",
+          "number": "",
           "label": null,
-          "title": "Generation Hope #1–5",
+          "title": "Phase 2 — Generation Hope #1–5",
           "parentId": "",
           "isGroup": true,
           "done": false,
@@ -8884,7 +8884,7 @@
           "id": "marvel-xmen-leadup-t1-c0",
           "number": "1",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #1",
+          "title": "Generation Hope #1 — Fifth Light (Zero)",
           "parentId": "marvel-xmen-leadup-t1",
           "isGroup": false,
           "done": false,
@@ -8899,7 +8899,7 @@
           "id": "marvel-xmen-leadup-t1-c1",
           "number": "2",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #2",
+          "title": "Generation Hope #2",
           "parentId": "marvel-xmen-leadup-t1",
           "isGroup": false,
           "done": false,
@@ -8914,7 +8914,7 @@
           "id": "marvel-xmen-leadup-t1-c2",
           "number": "3",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #3",
+          "title": "Generation Hope #3",
           "parentId": "marvel-xmen-leadup-t1",
           "isGroup": false,
           "done": false,
@@ -8929,7 +8929,7 @@
           "id": "marvel-xmen-leadup-t1-c3",
           "number": "4",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #4",
+          "title": "Generation Hope #4",
           "parentId": "marvel-xmen-leadup-t1",
           "isGroup": false,
           "done": false,
@@ -8944,7 +8944,7 @@
           "id": "marvel-xmen-leadup-t1-c4",
           "number": "5",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #5",
+          "title": "#5 — The Daddy Issue",
           "parentId": "marvel-xmen-leadup-t1",
           "isGroup": false,
           "done": false,
@@ -8957,11 +8957,11 @@
         },
         {
           "id": "marvel-xmen-leadup-t2",
-          "number": "1–18",
+          "number": "",
           "label": null,
-          "title": "Uncanny X-Force #1–18 + #5.1",
+          "title": "Phase 3 — Storm side lane · X-Men: Worlds Apart #1–4 (see Storm: World's Apart run)",
           "parentId": "",
-          "isGroup": false,
+          "isGroup": true,
           "done": false,
           "doneAt": null,
           "doneUpdatedAt": 0,
@@ -8972,10 +8972,100 @@
         },
         {
           "id": "marvel-xmen-leadup-t3",
-          "number": "1–5",
+          "number": "",
           "label": null,
-          "title": "Schism #1–5 + Regenesis",
+          "title": "Phase 3 — Curse of the Mutants · X-Men (2010) #1–6",
           "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c0",
+          "number": "1",
+          "label": null,
+          "title": "X-Men (2010) #1",
+          "parentId": "marvel-xmen-leadup-t3",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c1",
+          "number": "2",
+          "label": null,
+          "title": "X-Men (2010) #2",
+          "parentId": "marvel-xmen-leadup-t3",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c2",
+          "number": "3",
+          "label": null,
+          "title": "X-Men (2010) #3",
+          "parentId": "marvel-xmen-leadup-t3",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c3",
+          "number": "4",
+          "label": null,
+          "title": "X-Men (2010) #4",
+          "parentId": "marvel-xmen-leadup-t3",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c4",
+          "number": "5",
+          "label": null,
+          "title": "X-Men (2010) #5",
+          "parentId": "marvel-xmen-leadup-t3",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t3-c5",
+          "number": "6",
+          "label": null,
+          "title": "X-Men (2010) #6",
+          "parentId": "marvel-xmen-leadup-t3",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -8987,9 +9077,9 @@
         },
         {
           "id": "marvel-xmen-leadup-t4",
-          "number": "1–8",
+          "number": "",
           "label": null,
-          "title": "Wolverine and the X-Men #1–8",
+          "title": "Phase 4 — Remender Uncanny X-Force #1–18 + #19.1 bridge",
           "parentId": "",
           "isGroup": true,
           "done": false,
@@ -9004,7 +9094,7 @@
           "id": "marvel-xmen-leadup-t4-c0",
           "number": "1",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #1",
+          "title": "Uncanny X-Force #1",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9019,7 +9109,7 @@
           "id": "marvel-xmen-leadup-t4-c1",
           "number": "2",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #2",
+          "title": "#2",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9034,7 +9124,7 @@
           "id": "marvel-xmen-leadup-t4-c2",
           "number": "3",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #3",
+          "title": "#3",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9049,7 +9139,7 @@
           "id": "marvel-xmen-leadup-t4-c3",
           "number": "4",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #4",
+          "title": "#4",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9064,7 +9154,7 @@
           "id": "marvel-xmen-leadup-t4-c4",
           "number": "5",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #5",
+          "title": "#5",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9077,9 +9167,9 @@
         },
         {
           "id": "marvel-xmen-leadup-t4-c5",
-          "number": "6",
+          "number": "5.1",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #6",
+          "title": "Uncanny X-Force #5.1",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9092,9 +9182,9 @@
         },
         {
           "id": "marvel-xmen-leadup-t4-c6",
-          "number": "7",
+          "number": "6",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #7",
+          "title": "#6",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9107,9 +9197,189 @@
         },
         {
           "id": "marvel-xmen-leadup-t4-c7",
+          "number": "7",
+          "label": null,
+          "title": "#7",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c8",
           "number": "8",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #8",
+          "title": "#8",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c9",
+          "number": "9",
+          "label": null,
+          "title": "#9",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c10",
+          "number": "10",
+          "label": null,
+          "title": "#10",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c11",
+          "number": "11",
+          "label": null,
+          "title": "#11",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c12",
+          "number": "12",
+          "label": null,
+          "title": "#12",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c13",
+          "number": "13",
+          "label": null,
+          "title": "#13",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c14",
+          "number": "14",
+          "label": null,
+          "title": "#14",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c15",
+          "number": "15",
+          "label": null,
+          "title": "#15",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c16",
+          "number": "16",
+          "label": null,
+          "title": "#16",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c17",
+          "number": "17",
+          "label": null,
+          "title": "#17",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c18",
+          "number": "18",
+          "label": null,
+          "title": "#18",
+          "parentId": "marvel-xmen-leadup-t4",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t4-c19",
+          "number": "19.1",
+          "label": null,
+          "title": "Uncanny X-Force #19.1 — bridge",
           "parentId": "marvel-xmen-leadup-t4",
           "isGroup": false,
           "done": false,
@@ -9122,9 +9392,9 @@
         },
         {
           "id": "marvel-xmen-leadup-t5",
-          "number": "1–10",
+          "number": "",
           "label": null,
-          "title": "Uncanny X-Men Vol. 2 #1–10",
+          "title": "Optional parallel — New Mutants #15–21 (Fall of the New Mutants)",
           "parentId": "",
           "isGroup": true,
           "done": false,
@@ -9136,11 +9406,296 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c0",
+          "id": "marvel-xmen-leadup-t6",
+          "number": "",
+          "label": null,
+          "title": "Phase 5 — Gillen Uncanny X-Men #530–544",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c0",
+          "number": "530",
+          "label": null,
+          "title": "Uncanny X-Men #530",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c1",
+          "number": "531",
+          "label": null,
+          "title": "Uncanny X-Men #531",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c2",
+          "number": "532",
+          "label": null,
+          "title": "Uncanny X-Men #532",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c3",
+          "number": "533",
+          "label": null,
+          "title": "Uncanny X-Men #533",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c4",
+          "number": "534",
+          "label": null,
+          "title": "Uncanny X-Men #534",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c5",
+          "number": "535",
+          "label": null,
+          "title": "Uncanny X-Men #535",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c6",
+          "number": "536",
+          "label": null,
+          "title": "Uncanny X-Men #536",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c7",
+          "number": "537",
+          "label": null,
+          "title": "Uncanny X-Men #537",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c8",
+          "number": "538",
+          "label": null,
+          "title": "Uncanny X-Men #538",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c9",
+          "number": "539",
+          "label": null,
+          "title": "Uncanny X-Men #539",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c10",
+          "number": "540",
+          "label": null,
+          "title": "Uncanny X-Men #540",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c11",
+          "number": "541",
+          "label": null,
+          "title": "Uncanny X-Men #541",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c12",
+          "number": "542",
+          "label": null,
+          "title": "Uncanny X-Men #542",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c13",
+          "number": "543",
+          "label": null,
+          "title": "Uncanny X-Men #543",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t6-c14",
+          "number": "544",
+          "label": null,
+          "title": "Uncanny X-Men #544",
+          "parentId": "marvel-xmen-leadup-t6",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t7",
+          "number": "",
+          "label": null,
+          "title": "Optional — X-Men: Legacy #238–260 (Age of X at #245–247)",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t8",
+          "number": "",
+          "label": null,
+          "title": "Phase 6 — T'Challa lane (parallel) · Man Without Fear #513–523 physical + Most Dangerous Man Alive #523.1–529 (see Black Panther runs)",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t9",
+          "number": "",
+          "label": null,
+          "title": "Phase 7 — Schism + Regenesis",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t9-c0",
           "number": "1",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #1",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "X-Men: Schism #1",
+          "parentId": "marvel-xmen-leadup-t9",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9151,26 +9706,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c1",
-          "number": "10",
-          "label": null,
-          "title": "X-Men Lead-Up → AvX #10",
-          "parentId": "marvel-xmen-leadup-t5",
-          "isGroup": false,
-          "done": false,
-          "doneAt": null,
-          "doneUpdatedAt": 0,
-          "rating": null,
-          "note": "",
-          "legacy": false,
-          "updatedAt": 0
-        },
-        {
-          "id": "marvel-xmen-leadup-t5-c2",
+          "id": "marvel-xmen-leadup-t9-c1",
           "number": "2",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #2",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "X-Men: Schism #2",
+          "parentId": "marvel-xmen-leadup-t9",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9181,11 +9721,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c3",
+          "id": "marvel-xmen-leadup-t9-c2",
           "number": "3",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #3",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "X-Men: Schism #3",
+          "parentId": "marvel-xmen-leadup-t9",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9196,11 +9736,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c4",
+          "id": "marvel-xmen-leadup-t9-c3",
           "number": "4",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #4",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "X-Men: Schism #4",
+          "parentId": "marvel-xmen-leadup-t9",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9211,11 +9751,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c5",
+          "id": "marvel-xmen-leadup-t9-c4",
           "number": "5",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #5",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "X-Men: Schism #5",
+          "parentId": "marvel-xmen-leadup-t9",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9226,11 +9766,116 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c6",
+          "id": "marvel-xmen-leadup-t9-c5",
+          "number": "1",
+          "label": null,
+          "title": "X-Men: Regenesis #1",
+          "parentId": "marvel-xmen-leadup-t9",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10",
+          "number": "",
+          "label": null,
+          "title": "Phase 8 — Wolverine and the X-Men #1–8",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c0",
+          "number": "1",
+          "label": null,
+          "title": "Wolverine and the X-Men #1",
+          "parentId": "marvel-xmen-leadup-t10",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c1",
+          "number": "2",
+          "label": null,
+          "title": "Wolverine and the X-Men #2",
+          "parentId": "marvel-xmen-leadup-t10",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c2",
+          "number": "3",
+          "label": null,
+          "title": "Wolverine and the X-Men #3",
+          "parentId": "marvel-xmen-leadup-t10",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c3",
+          "number": "4",
+          "label": null,
+          "title": "Wolverine and the X-Men #4",
+          "parentId": "marvel-xmen-leadup-t10",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c4",
+          "number": "5",
+          "label": null,
+          "title": "Wolverine and the X-Men #5",
+          "parentId": "marvel-xmen-leadup-t10",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t10-c5",
           "number": "6",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #6",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "Wolverine and the X-Men #6",
+          "parentId": "marvel-xmen-leadup-t10",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9241,11 +9886,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c7",
+          "id": "marvel-xmen-leadup-t10-c6",
           "number": "7",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #7",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "Wolverine and the X-Men #7",
+          "parentId": "marvel-xmen-leadup-t10",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9256,11 +9901,11 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c8",
+          "id": "marvel-xmen-leadup-t10-c7",
           "number": "8",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #8",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "Wolverine and the X-Men #8",
+          "parentId": "marvel-xmen-leadup-t10",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9271,11 +9916,521 @@
           "updatedAt": 0
         },
         {
-          "id": "marvel-xmen-leadup-t5-c9",
+          "id": "marvel-xmen-leadup-t11",
+          "number": "",
+          "label": null,
+          "title": "Phase 8 — Uncanny X-Men Vol. 2 #1–10 (Extinction Team)",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c0",
+          "number": "1",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #1",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c1",
+          "number": "2",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #2",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c2",
+          "number": "3",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #3",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c3",
+          "number": "4",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #4",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c4",
+          "number": "5",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #5",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c5",
+          "number": "6",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #6",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c6",
+          "number": "7",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #7",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c7",
+          "number": "8",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #8",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c8",
           "number": "9",
           "label": null,
-          "title": "X-Men Lead-Up → AvX #9",
-          "parentId": "marvel-xmen-leadup-t5",
+          "title": "Uncanny X-Men Vol. 2 #9",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t11-c9",
+          "number": "10",
+          "label": null,
+          "title": "Uncanny X-Men Vol. 2 #10",
+          "parentId": "marvel-xmen-leadup-t11",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12",
+          "number": "",
+          "label": null,
+          "title": "Phase 8 — Uncanny X-Force #19–35 (finish Remender)",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c0",
+          "number": "19",
+          "label": null,
+          "title": "Uncanny X-Force #19",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c1",
+          "number": "20",
+          "label": null,
+          "title": "Uncanny X-Force #20",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c2",
+          "number": "21",
+          "label": null,
+          "title": "Uncanny X-Force #21",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c3",
+          "number": "22",
+          "label": null,
+          "title": "Uncanny X-Force #22",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c4",
+          "number": "23",
+          "label": null,
+          "title": "Uncanny X-Force #23",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c5",
+          "number": "24",
+          "label": null,
+          "title": "Uncanny X-Force #24",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c6",
+          "number": "25",
+          "label": null,
+          "title": "Uncanny X-Force #25",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c7",
+          "number": "26",
+          "label": null,
+          "title": "Uncanny X-Force #26",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c8",
+          "number": "27",
+          "label": null,
+          "title": "Uncanny X-Force #27",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c9",
+          "number": "28",
+          "label": null,
+          "title": "Uncanny X-Force #28",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c10",
+          "number": "29",
+          "label": null,
+          "title": "Uncanny X-Force #29",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c11",
+          "number": "30",
+          "label": null,
+          "title": "Uncanny X-Force #30",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c12",
+          "number": "31",
+          "label": null,
+          "title": "Uncanny X-Force #31",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c13",
+          "number": "32",
+          "label": null,
+          "title": "Uncanny X-Force #32",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c14",
+          "number": "33",
+          "label": null,
+          "title": "Uncanny X-Force #33",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c15",
+          "number": "34",
+          "label": null,
+          "title": "Uncanny X-Force #34",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t12-c16",
+          "number": "35",
+          "label": null,
+          "title": "Uncanny X-Force #35",
+          "parentId": "marvel-xmen-leadup-t12",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13",
+          "number": "",
+          "label": null,
+          "title": "Phase 9 — AvX preludes",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13-c0",
+          "number": "1",
+          "label": null,
+          "title": "Avengers: X-Sanction #1",
+          "parentId": "marvel-xmen-leadup-t13",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13-c1",
+          "number": "2",
+          "label": null,
+          "title": "Avengers: X-Sanction #2",
+          "parentId": "marvel-xmen-leadup-t13",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13-c2",
+          "number": "3",
+          "label": null,
+          "title": "Avengers: X-Sanction #3",
+          "parentId": "marvel-xmen-leadup-t13",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13-c3",
+          "number": "4",
+          "label": null,
+          "title": "Avengers: X-Sanction #4",
+          "parentId": "marvel-xmen-leadup-t13",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-xmen-leadup-t13-c4",
+          "number": "24.1",
+          "label": null,
+          "title": "Avengers #24.1",
+          "parentId": "marvel-xmen-leadup-t13",
           "isGroup": false,
           "done": false,
           "doneAt": null,
@@ -9287,7 +10442,7 @@
         }
       ],
       "rating": null,
-      "note": "Queue #4: Bridge runs from Second Coming through Schism into AvX.",
+      "note": "Canonical order Jan 1, 2027: Phases 1–9 from Second Coming (finished) to AvX. Next: Uncanny X-Men #526. Phase 3 Storm + Phase 6 T'Challa are side/parallel lanes in their own runs; optional arcs don't block the main line.",
       "reviewNote": "",
       "archived": false,
       "neverResurrect": false,
@@ -9302,12 +10457,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-avx",
@@ -9526,7 +10681,7 @@
         }
       ],
       "rating": null,
-      "note": "Queue #5: Main event finale following X-Men lead-up.",
+      "note": "Queue #5: Main event finale following X-Men lead-up. Phase 10 of canonical order. Optional: AvX Versus / Infinite / Consequences.",
       "reviewNote": "",
       "archived": false,
       "neverResurrect": false,
@@ -9541,12 +10696,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-02",
@@ -9599,13 +10754,13 @@
       "queueOrder": 5,
       "fieldUpdatedAt": {
         "lane": 0,
-        "rating": 1798821417326,
-        "note": 1798821417326,
+        "rating": 1798827452950,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-03",
@@ -9659,12 +10814,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-04",
@@ -9718,12 +10873,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-05",
@@ -9777,12 +10932,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
-        "archived": 1798821417326
+        "archived": 1798827452950
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-06",
@@ -9836,12 +10991,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-07",
@@ -9895,12 +11050,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-08",
@@ -9954,12 +11109,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-09",
@@ -10013,12 +11168,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-10",
@@ -10072,12 +11227,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-11",
@@ -10131,12 +11286,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-12",
@@ -10190,12 +11345,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-13",
@@ -10249,12 +11404,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-14",
@@ -10308,12 +11463,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-15",
@@ -10367,12 +11522,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-16",
@@ -10426,12 +11581,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-17",
@@ -10485,12 +11640,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-18",
@@ -10544,12 +11699,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-19",
@@ -10603,12 +11758,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-20",
@@ -10662,12 +11817,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-21",
@@ -10721,12 +11876,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-22",
@@ -10780,12 +11935,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-amazon-2026-23",
@@ -10839,12 +11994,12 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
-        "archived": 1798821417326
+        "archived": 1798827452950
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "phys-black-panther-man-without-fear",
@@ -10860,17 +12015,167 @@
       "cover": "assets/covers/black-panther-man-without-fear.jpg",
       "altCover": null,
       "coverKey": "black-panther-man-without-fear.jpg",
-      "totalIssues": 1,
-      "legacyTotal": 1,
+      "totalIssues": 11,
+      "legacyTotal": 11,
       "legacyRead": 0,
-      "nextIssueLabel": "Black Panther: The Man Without Fear",
+      "nextIssueLabel": "Black Panther: The Man Without Fear #513",
       "progressMode": "issues",
       "issues": [
         {
           "id": "phys-black-panther-man-without-fear-t0",
-          "number": "",
+          "number": "513",
           "label": null,
-          "title": "Black Panther: The Man Without Fear",
+          "title": "Black Panther: The Man Without Fear #513",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t1",
+          "number": "514",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #514",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t2",
+          "number": "515",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #515",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t3",
+          "number": "516",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #516",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t4",
+          "number": "517",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #517",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t5",
+          "number": "518",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #518",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t6",
+          "number": "519",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #519 — Storm Hunter",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t7",
+          "number": "520",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #520 — Storm Hunter",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t8",
+          "number": "521",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #521",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t9",
+          "number": "522",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #522",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "phys-black-panther-man-without-fear-t10",
+          "number": "523",
+          "label": null,
+          "title": "Black Panther: The Man Without Fear #523",
           "parentId": "",
           "isGroup": false,
           "done": false,
@@ -10883,7 +12188,7 @@
         }
       ],
       "rating": null,
-      "note": "Christmas gift from Alyse. Cover shown is Urban Jungle.",
+      "note": "Christmas gift from Alyse. Cover shown is Urban Jungle. Phase 6 T'Challa lane (parallel, canonical order); owned physical.",
       "reviewNote": "",
       "archived": false,
       "neverResurrect": false,
@@ -10898,12 +12203,191 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
+    },
+    {
+      "id": "marvel-black-panther-most-dangerous",
+      "title": "Black Panther: The Most Dangerous Man Alive",
+      "creator": "David Liss",
+      "category": "Marvel",
+      "tab": "Marvel",
+      "format": "Digital",
+      "lane": "side",
+      "mainLine": false,
+      "sequenceId": null,
+      "sequenceOrder": 0,
+      "cover": "",
+      "altCover": null,
+      "coverKey": "",
+      "totalIssues": 7,
+      "legacyTotal": 7,
+      "legacyRead": 0,
+      "nextIssueLabel": "Black Panther: The Most Dangerous Man Alive #523.1",
+      "progressMode": "issues",
+      "issues": [
+        {
+          "id": "marvel-black-panther-most-dangerous-t0",
+          "number": "",
+          "label": null,
+          "title": "Phase 6 — The Most Dangerous Man Alive #523.1–529",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c0",
+          "number": "523.1",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #523.1",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c1",
+          "number": "524",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #524",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c2",
+          "number": "525",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #525",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c3",
+          "number": "526",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #526",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c4",
+          "number": "527",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #527",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c5",
+          "number": "528",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #528",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t0-c6",
+          "number": "529",
+          "label": null,
+          "title": "Black Panther: The Most Dangerous Man Alive #529",
+          "parentId": "marvel-black-panther-most-dangerous-t0",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-black-panther-most-dangerous-t1",
+          "number": "",
+          "label": null,
+          "title": "Optional — Klaws of the Panther #1–4 (Shuri)",
+          "parentId": "",
+          "isGroup": true,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        }
+      ],
+      "rating": null,
+      "note": "Phase 6 T'Challa lane (parallel, canonical order), after Man Without Fear #513–523.",
+      "reviewNote": "",
+      "archived": false,
+      "neverResurrect": false,
+      "autoFinishedFrom": null,
+      "barcode": null,
+      "tags": [],
+      "source": "Marvel Comics app by WEBTOON",
+      "publisher": "Marvel",
+      "ownershipLabel": "",
+      "linkGroup": null,
+      "queueOrder": 6,
+      "fieldUpdatedAt": {
+        "lane": 0,
+        "rating": 0,
+        "note": 1798827452950,
+        "review": 0,
+        "archived": 0
+      },
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "marvel-storm-worlds-apart",
@@ -10919,17 +12403,62 @@
       "cover": "assets/covers/storm-worlds-apart.jpg",
       "altCover": null,
       "coverKey": "storm-worlds-apart.jpg",
-      "totalIssues": 1,
-      "legacyTotal": 1,
+      "totalIssues": 4,
+      "legacyTotal": 4,
       "legacyRead": 0,
-      "nextIssueLabel": "Storm: World's Apart",
+      "nextIssueLabel": "X-Men: Worlds Apart #1",
       "progressMode": "issues",
       "issues": [
         {
           "id": "marvel-storm-worlds-apart-t0",
-          "number": "",
+          "number": "1",
           "label": null,
-          "title": "Storm: World's Apart",
+          "title": "X-Men: Worlds Apart #1",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-storm-worlds-apart-t1",
+          "number": "2",
+          "label": null,
+          "title": "X-Men: Worlds Apart #2",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-storm-worlds-apart-t2",
+          "number": "3",
+          "label": null,
+          "title": "X-Men: Worlds Apart #3",
+          "parentId": "",
+          "isGroup": false,
+          "done": false,
+          "doneAt": null,
+          "doneUpdatedAt": 0,
+          "rating": null,
+          "note": "",
+          "legacy": false,
+          "updatedAt": 0
+        },
+        {
+          "id": "marvel-storm-worlds-apart-t3",
+          "number": "4",
+          "label": null,
+          "title": "X-Men: Worlds Apart #4",
           "parentId": "",
           "isGroup": false,
           "done": false,
@@ -10942,7 +12471,7 @@
         }
       ],
       "rating": null,
-      "note": "Read Storm from here onward.",
+      "note": "Phase 3 Storm side lane (canonical order) — read alongside Curse of the Mutants. Read Storm from here onward.",
       "reviewNote": "",
       "archived": false,
       "neverResurrect": false,
@@ -10957,19 +12486,19 @@
       "fieldUpdatedAt": {
         "lane": 0,
         "rating": 0,
-        "note": 1798821417326,
+        "note": 1798827452950,
         "review": 0,
         "archived": 0
       },
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     }
   ],
   "sequences": [
     {
       "id": "x-men-bridge",
-      "title": "X-Men: Second Coming → X-Men Lead-Up → AvX",
-      "note": "Main spine from the Muse queue. Side lanes never block this line.",
+      "title": "X-Men: Second Coming → Canonical Lead-Up → AvX",
+      "note": "Canonical order Jan 1, 2027 — Phases 1–9 in the lead-up run (Phase 3 Storm + Phase 6 T'Challa side/parallel), Phase 10 AvX. Side lanes never block this line.",
       "items": [
         {
           "id": "seq-second-coming",
@@ -10981,13 +12510,13 @@
           "id": "seq-xmen-leadup",
           "kind": "run",
           "runId": "marvel-xmen-leadup",
-          "label": "X-Men Lead-Up → AvX"
+          "label": "X-Men Lead-Up → AvX (Phases 1–9)"
         },
         {
           "id": "seq-avx",
           "kind": "run",
           "runId": "marvel-avx",
-          "label": "Avengers vs. X-Men"
+          "label": "Avengers vs. X-Men (Phase 10)"
         }
       ]
     }
@@ -11017,8 +12546,8 @@
       "note": "Preordered Nov 27 via ComicHub with Covers A, C and Redondo 1:25 ($18.96 as submitted). Greene variants are must-have watch items.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "static-2-b-c",
@@ -11044,8 +12573,8 @@
       "note": "Two copies preordered Dec 24 via ComicHub. $9.98 list total, approximately $8.98 at pickup with 10% discount.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "vixen-1",
@@ -11071,8 +12600,8 @@
       "note": "Check every three days. Ask before staging.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f62o8_abmuihv",
@@ -11098,8 +12627,8 @@
       "note": "Delayed Dec 23, 2026 → Jan 20, 2027. On order via ComicHub; ~$4.49 pickup with 10%.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f62os_0zh4lfj",
@@ -11125,8 +12654,8 @@
       "note": "Watch: not yet listed on ComicHub Dec 26. Stage/submit preorder before Mar 1, 2027 FOC (~$4.49 pickup with 10%).",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f62pd_6ia1wpo",
@@ -11152,8 +12681,8 @@
       "note": "Weekly Tuesday watch from Dec 29; preorder at Beyond when it lists (~$8.99 with 10%).",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f6auk_uamit9i",
@@ -11179,8 +12708,8 @@
       "note": "All four Static #1 covers preordered Nov 27 via ComicHub ($18.96 as submitted; Redondo may carry ratio premium). Cover B Greene listed separately.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f6av6_thk3d6k",
@@ -11206,8 +12735,8 @@
       "note": "Preordered Dec 7 via ComicHub, SUBMITTED, no payment taken.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     },
     {
       "id": "pull_my7f6avz_xvcncpl",
@@ -11233,8 +12762,8 @@
       "note": "Preordered Dec 7 via ComicHub in one combined submission, $9.98 total, no payment taken.",
       "archived": false,
       "barcode": null,
-      "createdAt": "2027-01-01T16:36:57.326Z",
-      "updatedAt": "2027-01-01T16:36:57.326Z"
+      "createdAt": "2027-01-01T18:17:32.950Z",
+      "updatedAt": "2027-01-01T18:17:32.950Z"
     }
   ],
   "physicalTbr": {
@@ -11259,8 +12788,8 @@
     }
   },
   "catalogBaseline": {
-    "runs": 48,
-    "issueRows": 590,
+    "runs": 49,
+    "issueRows": 689,
     "pullItems": 9,
     "physicalTbr": 28,
     "threeW3mEntries": 27,
@@ -11279,7 +12808,7 @@
     }
   },
   "meta": {
-    "createdAt": "2027-01-01T16:36:57.326Z",
-    "updatedAt": "2027-01-01T16:36:57.326Z"
+    "createdAt": "2027-01-01T18:17:32.950Z",
+    "updatedAt": "2027-01-01T18:17:32.950Z"
   }
 }

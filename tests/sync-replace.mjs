@@ -12,4 +12,4 @@ assert.match(read('../js/templates.js'),/data-action="sync-replace">\$\{icon\('s
 assert.match(read('../sw.js'),/endsWith\('\/seed.json'\)/);
 assert.ok(!read('../sw.js').includes("'./seed.json"));
 assert.ok(!read('../js/app.js').includes('HTTP '));
-console.log('sync-replace v35: PASS');
+console.log('sync-replace v36: PASS');

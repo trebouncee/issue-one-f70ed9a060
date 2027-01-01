@@ -1,19 +1,19 @@
-import {collectMissingCovers, searchCoverForItem} from './cover-search.js?v=35';
-import {decodeBarcode, recognizeImage} from './decode.js?v=35';
-import {normalizeCode, parseCode} from './lookup.js?v=35';
-import * as D from './data.js?v=35';
-import * as T from './templates.js?v=35';
-import { mountReader, wireLibbyLinks, listBooks, applyReaderProgress } from './reader.js?v=35';
-import { Store, STORAGE_KEY } from './store.js?v=35';
-import { icon } from './icons.js?v=35';
-import { createDictation } from './voice.js?v=35';
-import { createScanner, fileToResizedDataUrl, lookupBarcodeOnline, lookupTitleOnline, bestTitleFromOcr } from './scanner.js?v=35';
-import { applyRunAccent } from './theme.js?v=35';
-import { openAutoImport } from './auto-import.js?v=35';
-import { answerQuestion } from './vision.js?v=35';
-import { addPanels, updatePanel, removePanel, restorePanel, loadPanels, savePanels } from './panels.js?v=35';
-import { buildEnvelope, parseEnvelope, mergePanels, mergeReaderProgress, collectReaderProgress, savePendingProgress, LAST_BACKUP_KEY } from './backup.js?v=35';
-import { SEEDED_PANELS } from './panel-art.js?v=35';
+import {collectMissingCovers, searchCoverForItem} from './cover-search.js?v=36';
+import {decodeBarcode, recognizeImage} from './decode.js?v=36';
+import {normalizeCode, parseCode} from './lookup.js?v=36';
+import * as D from './data.js?v=36';
+import * as T from './templates.js?v=36';
+import { mountReader, wireLibbyLinks, listBooks, applyReaderProgress } from './reader.js?v=36';
+import { Store, STORAGE_KEY } from './store.js?v=36';
+import { icon } from './icons.js?v=36';
+import { createDictation } from './voice.js?v=36';
+import { createScanner, fileToResizedDataUrl, lookupBarcodeOnline, lookupTitleOnline, bestTitleFromOcr } from './scanner.js?v=36';
+import { applyRunAccent } from './theme.js?v=36';
+import { openAutoImport } from './auto-import.js?v=36';
+import { answerQuestion } from './vision.js?v=36';
+import { addPanels, updatePanel, removePanel, restorePanel, loadPanels, savePanels } from './panels.js?v=36';
+import { buildEnvelope, parseEnvelope, mergePanels, mergeReaderProgress, collectReaderProgress, savePendingProgress, LAST_BACKUP_KEY } from './backup.js?v=36';
+import { SEEDED_PANELS } from './panel-art.js?v=36';
 
 const ROUTES = ['home', 'runs', 'pull', 'shelf', 'search', 'vision', 'stats', 'reader'];
 const ROUTE_TITLES = { home: 'Home', runs: 'Library', pull: 'Pull List', shelf: 'TBR', search: 'Search', vision: 'Vision', stats: 'Stats', reader: 'Reader' };
@@ -171,7 +171,7 @@ function bootExtras() {
         swReloaded = true;
         window.location.reload();
       });
-      navigator.serviceWorker.register('./sw.js?v=35', { scope: './', updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=36', { scope: './', updateViaCache: 'none' })
         .then((reg) => reg.update().catch(() => undefined))
         .catch(() => { /* offline is optional */ });
     });

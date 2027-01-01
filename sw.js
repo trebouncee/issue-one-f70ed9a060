@@ -1,14 +1,14 @@
 // Network-first offline shell for the personal Issue One.
-const CACHE = 'issue-one-personal-v35';
+const CACHE = 'issue-one-personal-v36';
 const SHELL = [
-  './', './index.html', './stitch-v35.css?v=35', './design-tokens.css?v=35', './styles.css?v=35',
-  './manifest.webmanifest?v=35', 
-  './assets/bg-archival-halftone-dark.svg?v=35', './assets/banner-archival-panels.svg?v=35',
-  './assets/tab-bar-5-icons-ivory.svg', './assets/icon-bell-vermilion-dot.svg?v=35',
-  './js/assets-data.js?v=35', './js/cover-catalog.js?v=35', './js/title-match.js?v=35',
-  './js/app.js?v=35',  './js/icons.js?v=35',
-  './js/scanner.js?v=35', './js/decode.js?v=35', './js/receipt.js?v=35', './js/lookup.js?v=35', './js/store.js?v=35', './js/templates.js?v=35',
-  './js/cover-search.js?v=35', './js/home.js?v=35', './js/panel-art.js?v=35', './js/panel-art-1.js?v=35', './js/panel-art-2.js?v=35', './js/panel-art-3.js?v=35', './js/panel-art-4.js?v=35', './js/hero-art.js?v=35', './js/cover-art.js?v=35', './js/reader.js?v=35', './js/panels.js?v=35', './js/backup.js?v=35', './js/data.js?v=35', './js/vision.js?v=35', './js/muse-seed.js?v=35', './js/muse-data.js?v=35', './js/theme.js?v=35', './js/voice.js?v=35', './js/auto-import.js?v=35'
+  './', './index.html', './stitch-v36.css?v=36', './design-tokens.css?v=36', './styles.css?v=36',
+  './manifest.webmanifest?v=36',
+  './assets/bg-archival-halftone-dark.svg?v=36', './assets/banner-archival-panels.svg?v=36',
+  './assets/tab-bar-5-icons-ivory.svg', './assets/icon-bell-vermilion-dot.svg?v=36',
+  './js/assets-data.js?v=36', './js/cover-catalog.js?v=36', './js/title-match.js?v=36',
+  './js/app.js?v=36',  './js/icons.js?v=36',
+  './js/scanner.js?v=36', './js/decode.js?v=36', './js/receipt.js?v=36', './js/lookup.js?v=36', './js/store.js?v=36', './js/templates.js?v=36',
+  './js/cover-search.js?v=36', './js/home.js?v=36', './js/panel-art.js?v=36', './js/panel-art-1.js?v=36', './js/panel-art-2.js?v=36', './js/panel-art-3.js?v=36', './js/panel-art-4.js?v=36', './js/hero-art.js?v=36', './js/cover-art.js?v=36', './js/reader.js?v=36', './js/panels.js?v=36', './js/backup.js?v=36', './js/data.js?v=36', './js/vision.js?v=36', './js/muse-seed.js?v=36', './js/muse-data.js?v=36', './js/theme.js?v=36', './js/voice.js?v=36', './js/auto-import.js?v=36'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => Promise.all(SHELL.map(url => cache.add(url).catch(() => undefined)))).then(() => self.skipWaiting()));

@@ -1277,7 +1277,7 @@ export const MUSE_RUNS = [
     "ownership": "",
     "rating": 0,
     "review": "",
-    "notes": "Next main: complete the 15-chapter crossover checklist.",
+    "notes": "Finished Dec 31, 2026 — next is Uncanny X-Men #526 (Phase 1 Five Lights).",
     "nextLabel": "",
     "legacyTotal": 15,
     "legacyRead": 15,
@@ -3221,9 +3221,9 @@ export const MUSE_RUNS = [
     "ownership": "",
     "rating": 0,
     "review": "",
-    "notes": "Queue #4: Bridge runs from Second Coming through Schism into AvX.",
-    "nextLabel": "X-Men Lead-Up → AvX #526",
-    "legacyTotal": 27,
+    "notes": "Canonical order Jan 1, 2027: Phases 1–9 from Second Coming (finished) to AvX. Next: Uncanny X-Men #526. Phase 3 Storm + Phase 6 T'Challa are side/parallel lanes in their own runs; optional arcs don't block the main line.",
+    "nextLabel": "Uncanny X-Men #526 — Transonic",
+    "legacyTotal": 96,
     "legacyRead": 0,
     "coverKey": "xmen-leadup.jpg",
     "archived": false,
@@ -3231,174 +3231,575 @@ export const MUSE_RUNS = [
     "queueOrder": 4,
     "issues": [
       [
-        "Uncanny X-Men #526–529",
-        "526–529",
+        "Phase 1 — Five Lights · Uncanny X-Men #526–529",
+        "",
         0,
         [
           [
-            "X-Men Lead-Up → AvX #526",
+            "Uncanny X-Men #526 — Transonic",
             "526",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #527",
+            "#527 — Velocidad",
             "527",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #528",
+            "#528 — Oya",
             "528",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #529",
+            "#529 — Primal",
             "529",
             0
           ]
         ]
       ],
       [
-        "Generation Hope #1–5",
-        "1–5",
+        "Phase 2 — Generation Hope #1–5",
+        "",
         0,
         [
           [
-            "X-Men Lead-Up → AvX #1",
+            "Generation Hope #1 — Fifth Light (Zero)",
             "1",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #2",
+            "Generation Hope #2",
             "2",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #3",
+            "Generation Hope #3",
             "3",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #4",
+            "Generation Hope #4",
             "4",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #5",
+            "#5 — The Daddy Issue",
             "5",
             0
           ]
         ]
       ],
       [
-        "Uncanny X-Force #1–18 + #5.1",
-        "1–18",
-        0
+        "Phase 3 — Storm side lane · X-Men: Worlds Apart #1–4 (see Storm: World's Apart run)",
+        "",
+        0,
+        []
       ],
       [
-        "Schism #1–5 + Regenesis",
-        "1–5",
-        0
-      ],
-      [
-        "Wolverine and the X-Men #1–8",
-        "1–8",
+        "Phase 3 — Curse of the Mutants · X-Men (2010) #1–6",
+        "",
         0,
         [
           [
-            "X-Men Lead-Up → AvX #1",
+            "X-Men (2010) #1",
             "1",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #2",
+            "X-Men (2010) #2",
             "2",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #3",
+            "X-Men (2010) #3",
             "3",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #4",
+            "X-Men (2010) #4",
             "4",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #5",
+            "X-Men (2010) #5",
             "5",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #6",
+            "X-Men (2010) #6",
+            "6",
+            0
+          ]
+        ]
+      ],
+      [
+        "Phase 4 — Remender Uncanny X-Force #1–18 + #19.1 bridge",
+        "",
+        0,
+        [
+          [
+            "Uncanny X-Force #1",
+            "1",
+            0
+          ],
+          [
+            "#2",
+            "2",
+            0
+          ],
+          [
+            "#3",
+            "3",
+            0
+          ],
+          [
+            "#4",
+            "4",
+            0
+          ],
+          [
+            "#5",
+            "5",
+            0
+          ],
+          [
+            "Uncanny X-Force #5.1",
+            "5.1",
+            0
+          ],
+          [
+            "#6",
             "6",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #7",
+            "#7",
             "7",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #8",
+            "#8",
             "8",
-            0
-          ]
-        ]
-      ],
-      [
-        "Uncanny X-Men Vol. 2 #1–10",
-        "1–10",
-        0,
-        [
-          [
-            "X-Men Lead-Up → AvX #1",
-            "1",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #10",
+            "#9",
+            "9",
+            0
+          ],
+          [
+            "#10",
             "10",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #2",
+            "#11",
+            "11",
+            0
+          ],
+          [
+            "#12",
+            "12",
+            0
+          ],
+          [
+            "#13",
+            "13",
+            0
+          ],
+          [
+            "#14",
+            "14",
+            0
+          ],
+          [
+            "#15",
+            "15",
+            0
+          ],
+          [
+            "#16",
+            "16",
+            0
+          ],
+          [
+            "#17",
+            "17",
+            0
+          ],
+          [
+            "#18",
+            "18",
+            0
+          ],
+          [
+            "Uncanny X-Force #19.1 — bridge",
+            "19.1",
+            0
+          ]
+        ]
+      ],
+      [
+        "Optional parallel — New Mutants #15–21 (Fall of the New Mutants)",
+        "",
+        0,
+        []
+      ],
+      [
+        "Phase 5 — Gillen Uncanny X-Men #530–544",
+        "",
+        0,
+        [
+          [
+            "Uncanny X-Men #530",
+            "530",
+            0
+          ],
+          [
+            "Uncanny X-Men #531",
+            "531",
+            0
+          ],
+          [
+            "Uncanny X-Men #532",
+            "532",
+            0
+          ],
+          [
+            "Uncanny X-Men #533",
+            "533",
+            0
+          ],
+          [
+            "Uncanny X-Men #534",
+            "534",
+            0
+          ],
+          [
+            "Uncanny X-Men #535",
+            "535",
+            0
+          ],
+          [
+            "Uncanny X-Men #536",
+            "536",
+            0
+          ],
+          [
+            "Uncanny X-Men #537",
+            "537",
+            0
+          ],
+          [
+            "Uncanny X-Men #538",
+            "538",
+            0
+          ],
+          [
+            "Uncanny X-Men #539",
+            "539",
+            0
+          ],
+          [
+            "Uncanny X-Men #540",
+            "540",
+            0
+          ],
+          [
+            "Uncanny X-Men #541",
+            "541",
+            0
+          ],
+          [
+            "Uncanny X-Men #542",
+            "542",
+            0
+          ],
+          [
+            "Uncanny X-Men #543",
+            "543",
+            0
+          ],
+          [
+            "Uncanny X-Men #544",
+            "544",
+            0
+          ]
+        ]
+      ],
+      [
+        "Optional — X-Men: Legacy #238–260 (Age of X at #245–247)",
+        "",
+        0,
+        []
+      ],
+      [
+        "Phase 6 — T'Challa lane (parallel) · Man Without Fear #513–523 physical + Most Dangerous Man Alive #523.1–529 (see Black Panther runs)",
+        "",
+        0,
+        []
+      ],
+      [
+        "Phase 7 — Schism + Regenesis",
+        "",
+        0,
+        [
+          [
+            "X-Men: Schism #1",
+            "1",
+            0
+          ],
+          [
+            "X-Men: Schism #2",
             "2",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #3",
+            "X-Men: Schism #3",
             "3",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #4",
+            "X-Men: Schism #4",
             "4",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #5",
+            "X-Men: Schism #5",
             "5",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #6",
+            "X-Men: Regenesis #1",
+            "1",
+            0
+          ]
+        ]
+      ],
+      [
+        "Phase 8 — Wolverine and the X-Men #1–8",
+        "",
+        0,
+        [
+          [
+            "Wolverine and the X-Men #1",
+            "1",
+            0
+          ],
+          [
+            "Wolverine and the X-Men #2",
+            "2",
+            0
+          ],
+          [
+            "Wolverine and the X-Men #3",
+            "3",
+            0
+          ],
+          [
+            "Wolverine and the X-Men #4",
+            "4",
+            0
+          ],
+          [
+            "Wolverine and the X-Men #5",
+            "5",
+            0
+          ],
+          [
+            "Wolverine and the X-Men #6",
             "6",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #7",
+            "Wolverine and the X-Men #7",
             "7",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #8",
+            "Wolverine and the X-Men #8",
+            "8",
+            0
+          ]
+        ]
+      ],
+      [
+        "Phase 8 — Uncanny X-Men Vol. 2 #1–10 (Extinction Team)",
+        "",
+        0,
+        [
+          [
+            "Uncanny X-Men Vol. 2 #1",
+            "1",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #2",
+            "2",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #3",
+            "3",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #4",
+            "4",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #5",
+            "5",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #6",
+            "6",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #7",
+            "7",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #8",
             "8",
             0
           ],
           [
-            "X-Men Lead-Up → AvX #9",
+            "Uncanny X-Men Vol. 2 #9",
             "9",
+            0
+          ],
+          [
+            "Uncanny X-Men Vol. 2 #10",
+            "10",
+            0
+          ]
+        ]
+      ],
+      [
+        "Phase 8 — Uncanny X-Force #19–35 (finish Remender)",
+        "",
+        0,
+        [
+          [
+            "Uncanny X-Force #19",
+            "19",
+            0
+          ],
+          [
+            "Uncanny X-Force #20",
+            "20",
+            0
+          ],
+          [
+            "Uncanny X-Force #21",
+            "21",
+            0
+          ],
+          [
+            "Uncanny X-Force #22",
+            "22",
+            0
+          ],
+          [
+            "Uncanny X-Force #23",
+            "23",
+            0
+          ],
+          [
+            "Uncanny X-Force #24",
+            "24",
+            0
+          ],
+          [
+            "Uncanny X-Force #25",
+            "25",
+            0
+          ],
+          [
+            "Uncanny X-Force #26",
+            "26",
+            0
+          ],
+          [
+            "Uncanny X-Force #27",
+            "27",
+            0
+          ],
+          [
+            "Uncanny X-Force #28",
+            "28",
+            0
+          ],
+          [
+            "Uncanny X-Force #29",
+            "29",
+            0
+          ],
+          [
+            "Uncanny X-Force #30",
+            "30",
+            0
+          ],
+          [
+            "Uncanny X-Force #31",
+            "31",
+            0
+          ],
+          [
+            "Uncanny X-Force #32",
+            "32",
+            0
+          ],
+          [
+            "Uncanny X-Force #33",
+            "33",
+            0
+          ],
+          [
+            "Uncanny X-Force #34",
+            "34",
+            0
+          ],
+          [
+            "Uncanny X-Force #35",
+            "35",
+            0
+          ]
+        ]
+      ],
+      [
+        "Phase 9 — AvX preludes",
+        "",
+        0,
+        [
+          [
+            "Avengers: X-Sanction #1",
+            "1",
+            0
+          ],
+          [
+            "Avengers: X-Sanction #2",
+            "2",
+            0
+          ],
+          [
+            "Avengers: X-Sanction #3",
+            "3",
+            0
+          ],
+          [
+            "Avengers: X-Sanction #4",
+            "4",
+            0
+          ],
+          [
+            "Avengers #24.1",
+            "24.1",
             0
           ]
         ]
@@ -3418,7 +3819,7 @@ export const MUSE_RUNS = [
     "ownership": "",
     "rating": 0,
     "review": "",
-    "notes": "Queue #5: Main event finale following X-Men lead-up.",
+    "notes": "Queue #5: Main event finale following X-Men lead-up. Phase 10 of canonical order. Optional: AvX Versus / Infinite / Consequences.",
     "nextLabel": "Avengers vs. X-Men #0",
     "legacyTotal": 13,
     "legacyRead": 0,
@@ -4145,9 +4546,9 @@ export const MUSE_RUNS = [
     "ownership": "Owned · Christmas gift",
     "rating": 0,
     "review": "",
-    "notes": "Christmas gift from Alyse. Cover shown is Urban Jungle.",
-    "nextLabel": "Black Panther: The Man Without Fear",
-    "legacyTotal": 1,
+    "notes": "Christmas gift from Alyse. Cover shown is Urban Jungle. Phase 6 T'Challa lane (parallel, canonical order); owned physical.",
+    "nextLabel": "Black Panther: The Man Without Fear #513",
+    "legacyTotal": 11,
     "legacyRead": 0,
     "coverKey": "black-panther-man-without-fear.jpg",
     "archived": false,
@@ -4155,9 +4556,131 @@ export const MUSE_RUNS = [
     "queueOrder": 27,
     "issues": [
       [
-        "Black Panther: The Man Without Fear",
-        "",
+        "Black Panther: The Man Without Fear #513",
+        "513",
         0
+      ],
+      [
+        "Black Panther: The Man Without Fear #514",
+        "514",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #515",
+        "515",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #516",
+        "516",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #517",
+        "517",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #518",
+        "518",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #519 — Storm Hunter",
+        "519",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #520 — Storm Hunter",
+        "520",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #521",
+        "521",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #522",
+        "522",
+        0
+      ],
+      [
+        "Black Panther: The Man Without Fear #523",
+        "523",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "marvel-black-panther-most-dangerous",
+    "title": "Black Panther: The Most Dangerous Man Alive",
+    "category": "Marvel",
+    "tab": "Marvel",
+    "lane": "Side Lane",
+    "format": "Digital",
+    "source": "Marvel Comics app by WEBTOON",
+    "creators": "David Liss",
+    "publisher": "Marvel",
+    "ownership": "",
+    "rating": 0,
+    "review": "",
+    "notes": "Phase 6 T'Challa lane (parallel, canonical order), after Man Without Fear #513–523.",
+    "nextLabel": "Black Panther: The Most Dangerous Man Alive #523.1",
+    "legacyTotal": 7,
+    "legacyRead": 0,
+    "coverKey": "",
+    "archived": false,
+    "mainNext": false,
+    "queueOrder": 6,
+    "issues": [
+      [
+        "Phase 6 — The Most Dangerous Man Alive #523.1–529",
+        "",
+        0,
+        [
+          [
+            "Black Panther: The Most Dangerous Man Alive #523.1",
+            "523.1",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #524",
+            "524",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #525",
+            "525",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #526",
+            "526",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #527",
+            "527",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #528",
+            "528",
+            0
+          ],
+          [
+            "Black Panther: The Most Dangerous Man Alive #529",
+            "529",
+            0
+          ]
+        ]
+      ],
+      [
+        "Optional — Klaws of the Panther #1–4 (Shuri)",
+        "",
+        0,
+        []
       ]
     ]
   },
@@ -4174,9 +4697,9 @@ export const MUSE_RUNS = [
     "ownership": "",
     "rating": 0,
     "review": "",
-    "notes": "Read Storm from here onward.",
-    "nextLabel": "Storm: World's Apart",
-    "legacyTotal": 1,
+    "notes": "Phase 3 Storm side lane (canonical order) — read alongside Curse of the Mutants. Read Storm from here onward.",
+    "nextLabel": "X-Men: Worlds Apart #1",
+    "legacyTotal": 4,
     "legacyRead": 0,
     "coverKey": "storm-worlds-apart.jpg",
     "archived": false,
@@ -4184,8 +4707,23 @@ export const MUSE_RUNS = [
     "queueOrder": 99,
     "issues": [
       [
-        "Storm: World's Apart",
-        "",
+        "X-Men: Worlds Apart #1",
+        "1",
+        0
+      ],
+      [
+        "X-Men: Worlds Apart #2",
+        "2",
+        0
+      ],
+      [
+        "X-Men: Worlds Apart #3",
+        "3",
+        0
+      ],
+      [
+        "X-Men: Worlds Apart #4",
+        "4",
         0
       ]
     ]

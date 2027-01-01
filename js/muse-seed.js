@@ -217,12 +217,12 @@ export function buildMuseState() {
     sequences: [
       {
         id: 'x-men-bridge',
-        title: 'X-Men: Second Coming → X-Men Lead-Up → AvX',
-        note: 'Main spine from the Muse queue. Side lanes never block this line.',
+        title: 'X-Men: Second Coming → Canonical Lead-Up → AvX',
+        note: 'Canonical order Jan 1, 2027 — Phases 1–9 in the lead-up run (Phase 3 Storm + Phase 6 T\'Challa side/parallel), Phase 10 AvX. Side lanes never block this line.',
         items: [
           { id: 'seq-second-coming', kind: 'run', runId: 'marvel-second-coming', label: 'X-Men: Second Coming' },
-          { id: 'seq-xmen-leadup', kind: 'run', runId: 'marvel-xmen-leadup', label: 'X-Men Lead-Up → AvX' },
-          { id: 'seq-avx', kind: 'run', runId: 'marvel-avx', label: 'Avengers vs. X-Men' }
+          { id: 'seq-xmen-leadup', kind: 'run', runId: 'marvel-xmen-leadup', label: 'X-Men Lead-Up → AvX (Phases 1–9)' },
+          { id: 'seq-avx', kind: 'run', runId: 'marvel-avx', label: 'Avengers vs. X-Men (Phase 10)' }
         ]
       }
     ],

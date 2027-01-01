@@ -1,4 +1,4 @@
-import { buildMuseState } from './muse-seed.js?v=35';
+import { buildMuseState } from './muse-seed.js?v=36';
 // Data model, seed snapshot and pure selectors for Issue One.
 // Everything the UI shows is derived from this state; nothing is invented at render time.
 
@@ -510,13 +510,20 @@ const REC_PATHS = [
       { title: 'X-Men: Messiah Complex', detail: 'Event · 2007–08', creator: 'Ed Brubaker, Mike Carey, Peter David, Craig Kyle & Christopher Yost', category: 'Marvel', why: 'The first mutant birth since M-Day, and the fight over Hope begins.', match: /messiah complex/ },
       { title: 'X-Men: Messiah War', detail: 'Event · 2009', creator: 'Craig Kyle, Christopher Yost & Duane Swierczynski', category: 'Marvel', why: 'Cable and Hope in the future, with Bishop still hunting them.', match: /messiah war/ },
       { title: 'X-Men: Second Coming', detail: 'Event · 2010', creator: 'Kyle, Yost, Matt Fraction, Mike Carey & Zeb Wells', category: 'Marvel', why: 'Hope returns to the present. The Messiah trilogy closes — and the Five Lights ignite.', match: /second coming/ },
-      { title: 'Generation Hope', detail: '#1–17 · 2010–12', creator: 'Kieron Gillen', category: 'Marvel', why: 'Direct follow-up: Hope leads the Five Lights, the first new mutants born after Second Coming.', match: /generation hope/ },
-      { title: 'Uncanny X-Men: The Five Lights / Quarantine', detail: 'Uncanny X-Men #526–534 · 2010–11', creator: 'Matt Fraction & Kieron Gillen', category: 'Marvel', why: 'The main X-Men title in the same months: new mutants appearing, Utopia under pressure.', match: /five lights|quarantine|uncanny x-men.*52[6-9]|uncanny x-men.*53[0-4]/ },
-      { title: 'X-Men: Schism', detail: 'Event · 2011', creator: 'Jason Aaron', category: 'Marvel', why: 'Cyclops and Wolverine split over what young mutants should be asked to do — Hope’s generation is the fault line.', match: /\bschism\b/ },
-      { title: 'X-Men: Regenesis', detail: 'One-shot · 2011', creator: 'Kieron Gillen & Jason Aaron', category: 'Marvel', why: 'The roster split made official: who stays on Utopia, who goes back to Westchester.', match: /regenesis/ },
-      { title: 'Wolverine and the X-Men', detail: '#1–18 · 2011–12', creator: 'Jason Aaron', category: 'Marvel', why: 'Wolverine’s school reopens. Read alongside Uncanny for the full Regenesis picture.', match: /wolverine and the x-men/ },
-      { title: 'Uncanny X-Men (2011)', detail: '#1–20 · 2011–12', creator: 'Kieron Gillen', category: 'Marvel', why: 'Cyclops’ Extinction Team on Utopia, hardening toward the Phoenix’s return.', match: /uncanny x-men.*2011|extinction team/ },
-      { title: 'Avengers: X-Sanction', detail: '#1–4 · 2011–12', creator: 'Jeph Loeb & Ed McGuinness', category: 'Marvel', why: 'Cable returns with a warning about Hope. The direct prelude to Avengers vs. X-Men.', match: /x-sanction/ },
+      { title: 'Uncanny X-Men: Five Lights', detail: '#526–529', creator: 'Matt Fraction', category: 'Marvel', why: 'Meet the new mutants discovered after Second Coming.', match: /five lights|uncanny x-men.*526/ },
+      { title: 'Generation Hope', detail: '#1–5 · 2010–11', creator: 'Kieron Gillen', category: 'Marvel', why: 'Hope leads the Five Lights.', match: /generation hope/ },
+      { title: 'X-Men: Worlds Apart', detail: '#1–4 · Storm side lane', creator: 'Christopher Yost', category: 'Marvel', why: 'Follow Storm in her own side lane.', match: /worlds apart|world s apart/ },
+      { title: 'X-Men: Curse of the Mutants', detail: 'X-Men (2010) #1–6', creator: 'Victor Gischler', category: 'Marvel', why: 'The X-Men face the vampire threat.', match: /curse of the mutants|^x men 2010/ },
+      { title: 'Uncanny X-Force', detail: '#1–18 + #19.1 bridge', creator: 'Rick Remender', category: 'Marvel', why: 'Remender’s X-Force begins its mission.', match: /uncanny x force(?!.*(?:19 35|finale))/ },
+      { title: 'Uncanny X-Men: Gillen', detail: '#530–544', creator: 'Kieron Gillen', category: 'Marvel', why: 'Gillen continues the Utopia story.', match: /uncanny x men.*(?:gillen|530)/ },
+      { title: 'Black Panther: The Man Without Fear', detail: '#513–523 · physical', creator: 'David Liss', category: 'Marvel', why: 'T’Challa’s parallel New York story.', match: /man without fear/ },
+      { title: 'Black Panther: The Most Dangerous Man Alive', detail: '#523.1–529', creator: 'David Liss', category: 'Marvel', why: 'Continue T’Challa’s parallel story.', match: /most dangerous man alive/ },
+      { title: 'X-Men: Schism', detail: '#1–5', creator: 'Jason Aaron', category: 'Marvel', why: 'Cyclops and Wolverine split over their future.', match: /\bschism\b/ },
+      { title: 'X-Men: Regenesis', detail: '#1', creator: 'Kieron Gillen & Jason Aaron', category: 'Marvel', why: 'The roster split becomes official.', match: /regenesis/ },
+      { title: 'Wolverine and the X-Men', detail: '#1–8', creator: 'Jason Aaron', category: 'Marvel', why: 'Wolverine reopens the school.', match: /wolverine and the x men/ },
+      { title: 'Uncanny X-Men Vol. 2', detail: '#1–10 · Extinction Team', creator: 'Kieron Gillen', category: 'Marvel', why: 'Follow Cyclops’ Extinction Team.', match: /uncanny x men.*(?:vol 2|2011|extinction team)/ },
+      { title: 'Uncanny X-Force: Remender finale', detail: '#19–35', creator: 'Rick Remender', category: 'Marvel', why: 'Finish Remender’s run.', match: /uncanny x force.*(?:19 35|finale)/ },
+      { title: 'Avengers: X-Sanction', detail: '#1–4 + Avengers #24.1', creator: 'Jeph Loeb & Ed McGuinness', category: 'Marvel', why: 'Cable returns with a warning about Hope.', match: /x sanction/ },
       { title: 'Avengers vs. X-Men', detail: 'Event · 2012', creator: 'Bendis, Aaron, Brubaker, Fraction & Hickman', category: 'Marvel', why: 'The Phoenix comes for Hope. Everything since Second Coming has been building to this.', match: /avengers vs\.? x-men|\bavx\b/ },
       { title: 'All-New X-Men', detail: '#1–15 · 2012–13', creator: 'Brian Michael Bendis', category: 'Marvel', why: 'The fallout: the original five X-Men are pulled into the present to confront what Cyclops became.', match: /all-new x-men/ },
       { title: 'Uncanny Avengers', detail: '#1–11 · 2012–13', creator: 'Rick Remender', category: 'Marvel', why: 'A unity team tries to heal the Avengers/X-Men rift AvX left behind.', match: /uncanny avengers/ }

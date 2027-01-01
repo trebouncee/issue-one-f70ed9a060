@@ -32,4 +32,4 @@ assert.ok(scoreCandidate({title:'Saga Vol. 1'},{title:'Saga Vol. 2'}).mismatch);
 assert.equal(parseOpenLibrarySearch({docs:[{title:'Batman',subtitle:'The Long Halloween',cover_i:9}]})[0].title,'Batman: The Long Halloween');
 assert.ok(!read('../js/cover-search.js').includes('Google Books'));
 assert.ok(!read('../js/cover-search.js').includes('HTTP '));
-console.log('cover-search v35: PASS');
+console.log('cover-search v36: PASS');
