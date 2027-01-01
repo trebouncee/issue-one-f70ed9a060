@@ -1,12 +1,12 @@
-// Network-first offline shell for the blank tester.
-const CACHE = 'issue-one-personal-v27.1';
+// Network-first offline shell for the personal Issue One.
+const CACHE = 'issue-one-personal-v28';
 const SHELL = [
   './', './index.html', './design-tokens.css?v=27', './styles.css?v=27.1',
-  './manifest.webmanifest?v=27', 
+  './manifest.webmanifest?v=28', 
   './assets/bg-archival-halftone-dark.svg?v=22', './assets/banner-archival-panels.svg?v=22',
   './assets/tab-bar-5-icons-ivory.svg', './assets/icon-bell-vermilion-dot.svg?v=22',
   './js/assets-data.js?v=22', './js/cover-catalog.js?v=22', './js/title-match.js?v=22',
-  './js/app.js?v=27.1', './js/data.js?v=22', './js/icons.js?v=22',
+  './js/app.js?v=28', './js/data.js?v=22', './js/icons.js?v=22',
   './js/scanner.js?v=22', './js/decode.js?v=22', './js/receipt.js?v=22', './js/lookup.js?v=22', './js/store.js?v=22', './js/templates.js?v=27.1',
   './js/home.js?v=27.1', './js/hero-art.js?v=27.1', './js/reader.js?v=26', './js/panels.js?v=26', './js/vision.js?v=26', './js/muse-seed.js?v=26', './js/muse-data.js?v=26', './js/theme.js?v=22', './js/voice.js?v=22', './js/auto-import.js?v=22'
 ];
@@ -14,7 +14,7 @@ self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => Promise.all(SHELL.map(url => cache.add(url).catch(() => undefined)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('issue-one-tester-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('issue-one-personal-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', event => {
   const req = event.request;
