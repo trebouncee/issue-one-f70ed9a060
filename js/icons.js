@@ -1,9 +1,9 @@
 // Single source for the app's line icons. No emoji, no external icon font.
 const P = {
   home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/>',
-  library: '<path d="M4 4h4v16H4z"/><path d="M10 4h4v16h-4z"/><path d="m15.5 5 3.8-1 3.2 15.2-3.8 1z"/>',
+  library: '<path d="M4 4h4v17H4z"/><path d="M10 4h4v17h-4z"/><path d="m15.5 5 3.8-1 3.2 15.2-3.8 1z"/>',
   pull: '<path d="M6 3h12v18l-6-4-6 4z"/><path d="M9 8h6"/>',
-  shelf: '<path d="M3 20h18"/><path d="M5 20V6h4v14"/><path d="M10 20V4h4v16"/><path d="M15 20V8h4v12"/>',
+  shelf: '<path d="M3 20h18"/><path d="M5 20V6h4v14"/><path d="M10 20V4h4v17"/><path d="M15 20V8h4v12"/>',
   stats: '<path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/>',
   plus: '<path d="M12 5v14"/><path d="M5 12h14"/>',
   minus: '<path d="M5 12h14"/>',

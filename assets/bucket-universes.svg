@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Universes bucket">
+  <g fill="none" stroke="#8CA5C2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="20"/>
+    <path d="M12 32h40"/>
+    <path d="M32 12c5.5 5.5 8.4 12.2 8.4 20S37.5 46.5 32 52c-5.5-5.5-8.4-12.2-8.4-20S26.5 17.5 32 12Z"/>
+    <path d="M14.5 20.5c5 2.5 10.8 3.8 17.5 3.8s12.5-1.3 17.5-3.8"/>
+    <path d="M14.5 43.5c5-2.5 10.8-3.8 17.5-3.8s12.5 1.3 17.5 3.8"/>
+  </g>
+  <ellipse cx="32" cy="32" rx="27" ry="8" fill="none" stroke="#F4F1EA" stroke-opacity="0.55" stroke-width="1.6" transform="rotate(-24 32 32)"/>
+  <circle cx="55" cy="20" r="2.4" fill="#D4A63C"/>
+</svg>

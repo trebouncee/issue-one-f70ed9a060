@@ -1,6 +1,6 @@
-// Matte Obsidian theme tokens for the blank tester build: monochrome chrome only.
+// Matte Obsidian theme tokens for the personal catalog build: monochrome chrome only.
 // Per-run accents stay on the white/gray scale so opening a run never tints the
-// chrome and nothing biases a tester toward particular series.
+// chrome and nothing biases a reader toward particular series.
 
 export const DEFAULT_PALETTE = Object.freeze({
   id: 'obsidian',
@@ -16,7 +16,7 @@ export const DEFAULT_PALETTE = Object.freeze({
 
 export const SANDSTONE = '#9A9A9A';
 
-// Tester build keeps a single monochrome palette; the matcher returns the default.
+// The personal build keeps a single monochrome palette; the matcher returns the default.
 export const RUN_PALETTES = Object.freeze([]);
 
 function rgba(hex, alpha) {
