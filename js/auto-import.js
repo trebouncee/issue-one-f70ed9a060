@@ -1,4 +1,4 @@
-import { lookupBarcodeOnline } from './scanner.js?v=33';
+import { lookupBarcodeOnline } from './scanner.js?v=34';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
